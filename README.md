@@ -1,6 +1,6 @@
 # Hello, I'm Marwan 👋
 
-I'm a Backend Engineer with solid experience designing and developing scalable, high-performance Backend Systems and APIs using .NET Core, NestJS, REST API, Clean Architecture and PostgrSQL.
+I'm a Backend Engineer with solid experience in designing and developing scalable, high-performance Backend Systems and APIs.
 
 ### 📬 Reach me at:
 
