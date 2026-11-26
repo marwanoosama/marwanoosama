@@ -6,7 +6,7 @@ I'm a Backend Engineer with solid experience in designing and developing scalabl
 
 * [LinkedIn](https://www.linkedin.com/in/marwanoosama)
 * [portfolio](https://marwanosama.vercel.app/)
-* [marwan.osama2004@gmail.com](mailto:marwanossama2004@gmail.com)
+* [marwan.osama2004@outlook.com](mailto:marwanossama2004@gmail.com)
 
 ---
 
